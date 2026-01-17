@@ -1,0 +1,10 @@
+latitude,longitude,name,country,potential
+37.7749,-122.4194,San Francisco,USA,0.85
+40.7128,-74.0060,New York,USA,0.72
+51.5074,-0.1278,London,UK,0.65
+48.8566,2.3522,Paris,France,0.68
+35.6762,139.6503,Tokyo,Japan,0.70
+-33.8688,151.2093,Sydney,Australia,0.88
+25.2048,55.2708,Dubai,UAE,0.92
+28.6139,77.2090,New Delhi,India,0.80
+

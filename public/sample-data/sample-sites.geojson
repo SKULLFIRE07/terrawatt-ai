@@ -1,0 +1,45 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-122.4194, 37.7749]
+      },
+      "properties": {
+        "name": "Solar Farm Alpha",
+        "type": "solar",
+        "capacity": "100MW",
+        "status": "operational"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-74.0060, 40.7128]
+      },
+      "properties": {
+        "name": "Wind Farm Beta",
+        "type": "wind",
+        "capacity": "250MW",
+        "status": "planned"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-0.1278, 51.5074]
+      },
+      "properties": {
+        "name": "Hydro Plant Gamma",
+        "type": "hydro",
+        "capacity": "50MW",
+        "status": "operational"
+      }
+    }
+  ]
+}
+
